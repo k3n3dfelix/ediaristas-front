@@ -1,5 +1,3 @@
-function RoundedButton() {
-  return <div>meu botão</div>;
-}
+import { RoundedButtonStyled } from "./RoundedButton.styled";
 
-export default RoundedButton;
+export default RoundedButtonStyled;
